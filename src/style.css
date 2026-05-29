@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+
+@layer base {
+  body {
+    @apply bg-zinc-950 text-zinc-100 antialiased;
+    font-family: 'IBM Plex Sans', sans-serif;
+  }
+
+  html::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  html::-webkit-scrollbar-track {
+    background: #09090b; /* цвет трека глобального */
+  }
+
+  html::-webkit-scrollbar-thumb {
+    background: #fdc700;
+    border-radius: 999px;
+  }
+
+  /* Внутренние scrollbar’ы всех элементов кроме html */
+  body *::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  body *::-webkit-scrollbar-track {
+    background: transparent;
+    margin: 8px 8px 0px 8px;
+  }
+
+  body *::-webkit-scrollbar-thumb {
+    background: #fdc700 !important;
+    border-radius: 999px;
+    border: 3px solid transparent;
+  }
+}
